@@ -38,4 +38,22 @@ Note: (M/F) indicates steps available when player is using a Male character (M) 
 
 ### Book of Love
 
-* (M/F)
+* (M/F) Talk to Senna about the Sybil's progress. She will send you to Riften to retrieve a book left at the Temple of Mara by the previous Mother of the temple of Dibella for safekeeping.
+* (M/F) In Riften, talk to Dinya Balu. She will only give you the book once you understand the many kinds of Love and the relationship between Mara and Dibella. Help her with the three vanilla quests about the Temple of Mara.
+* (M/F) Once you have the book, read it... and return to Markarth to educate the Sybil about Love. 
+
+### Corruption
+
+* (M/F) Talk to Senna about the Sybil.. she is deeply concerned that the Sybil is hopelessly corrupted by Mother Hamal. She will tell you to investigate the underground baths, where she saw Hamal perform rituals in front of the statues. 
+* (M/F) In the baths, you should find a locked box and a key. Inside the box is a letter from Haelga to Mother Hamal revealing her true colors.
+* (M/F) Talk to Senna after finding the letter and confront Hamal with the letter.
+* (M/F) Hamal will tell you all is lost and that the Temple is corrupted. Talking to Senna will confirm that. Your only hope is to travel back to Riften and confront Haelga.
+
+### Haelga's game
+
+* (M/F) Once in Riften, Haelga will deny everything. Your only chance is to find a way to pressure her.
+* (M/F) Talk to her niece, Svana. She will complain about her working conditions and will offer a way to blackmail Haelga by collecting three Marks of Dibella from her aunt's lovers (vanilla quest).
+* (M/F) Once you confronted Haelga with the marks, talk to Svana to complete the vanilla quest. Then talk to Haelga again to pressure her.... except she will deny everything, even under pressure.
+* (M/F) Talk to Svana again for the big reveal. You are left with two choices - leaving the temple of Dibella corrupted or halting the corruption.
+
+[End of Chapter 1.... Chapter 2 is under development]
