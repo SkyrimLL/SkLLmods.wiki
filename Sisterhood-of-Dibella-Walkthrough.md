@@ -12,3 +12,4 @@ Note: (M/F) indicates steps available when player is using a Male character (M) 
 
 * (M/F) Rescue the new Sybil and bring her back to the Temple safely. Once you have returned and talked to Mother Hamal about the Sybil, she will tell you to drink from the altar in the main Temple. Drink and receive the Agent of Dibella perk.
 
+[Work in progress...]
