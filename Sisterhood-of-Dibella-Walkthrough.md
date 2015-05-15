@@ -1,5 +1,7 @@
 Note: (M/F) indicates steps available when player is using a Male character (M) or Female character (F).
 
+### Prelude 
+
 * (F) Talk to a Traveling Sister to receive a random quest start to go and meet Senna at the Temple in Markarth
 * (M/F) Talk to anyone with the topic 'What do you think of the Temple of Dibella' to get some hints about what is happening to the Temple
 
