@@ -55,5 +55,6 @@ Note: (M/F) indicates steps available when player is using a Male character (M) 
 * (M/F) Talk to her niece, Svana. She will complain about her working conditions and will offer a way to blackmail Haelga by collecting three Marks of Dibella from her aunt's lovers (vanilla quest).
 * (M/F) Once you confronted Haelga with the marks, talk to Svana to complete the vanilla quest. Then talk to Haelga again to pressure her.... except she will deny everything, even under pressure.
 * (M/F) Talk to Svana again for the big reveal. You are left with two choices - leaving the temple of Dibella corrupted or halting the corruption.
+* (M/F) Go back to the temple in Markarth to see the results of your choice. If you chose corruption, check out the underground baths for a surprise. If you stopped the corruption, the sister's outfits will reflect the change.
 
 [End of Chapter 1.... Chapter 2 is under development]
