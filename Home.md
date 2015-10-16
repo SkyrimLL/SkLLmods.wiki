@@ -7,7 +7,7 @@ This personal compilation of Skyrim mods created for LL includes:
 * [Download link](http://www.loverslab.com/files/file/209-sexlab-alicia-painslut-2015-06-13/)
 
 ### [SexLab Hormones](http://www.loverslab.com/topic/22195-sexlab-hormones-2015-01-17/)
-* [Next version - 2.0.2](https://github.com/SkyrimLL/SkLLmods/milestones/Hormones%202.0.2)
+* [Next version - 2.0.3](https://github.com/SkyrimLL/SkLLmods/milestones/Hormones%202.0.3)
 * [Backlog](https://github.com/SkyrimLL/SkLLmods/issues?q=is%3Aopen+label%3AHormones+no%3Amilestone)
 * [Download link](http://www.loverslab.com/files/file/416-sexlab-hormones-2015-07-17/)
 
@@ -17,11 +17,11 @@ This personal compilation of Skyrim mods created for LL includes:
 * [Download link](http://www.loverslab.com/files/file/363-sexlab-mind-control-2015-06-13/)
 
 ### [SexLab Stories and Stories Devious](http://www.loverslab.com/topic/31581-sexlab-stories-2014-09-07/)
-* [Next version - 0.7](https://github.com/SkyrimLL/SkLLmods/milestones/Stories%200.7)
+* [Next version - 0.8](https://github.com/SkyrimLL/SkLLmods/milestones/Stories%200.8)
 * [Backlog](https://github.com/SkyrimLL/SkLLmods/issues?q=is%3Aopen+label%3AStories+no%3Amilestone)
 * [Download link](http://www.loverslab.com/files/file/1061-sexlab-stories-2015-06-13/)
 
 ### [SexLab Dibella Sisterhood and Sisters customization add-on](http://www.loverslab.com/topic/21873-the-sisterhood-of-dibella-2015-03-14/)
-* [Next version - 1.2.7](https://github.com/SkyrimLL/SkLLmods/milestones/Sisterhood%201.2.7)
+* [Next version - 1.2.8](https://github.com/SkyrimLL/SkLLmods/milestones/Sisterhood%201.2.8)
 * [Backlog](https://github.com/SkyrimLL/SkLLmods/issues?q=is%3Aopen+label%3ASisterhood+no%3Amilestone)
 * [Download link](http://www.loverslab.com/files/file/392-the-sisterhood-of-dibella-2015-06-14/)
