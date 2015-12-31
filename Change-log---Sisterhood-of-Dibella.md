@@ -1,3 +1,12 @@
+Version 1.2.9 - 2015-12-31
+
+- Added: Complete Chapter 2 - redemption branch 
+- Added: Disable Initiation topics once Corruption or Redemption quests have started 
+- Added: Remove children from some quest related topics 
+- Added: Disable Fjotra/Hamal bound pose if sexlab anim is running 
+
+- Fixed: Hamal will often say more shrines need to be corrupted even after all shrines are done. 
+
 Version 1.2.8 - 2015-12-22
 
 - Added: Chapter 2 - corruption branch 
