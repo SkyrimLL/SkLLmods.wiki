@@ -6,6 +6,7 @@ Version 1.2.9 - 2015-12-31
 - Added: Disable Fjotra/Hamal bound pose if sexlab anim is running 
 
 - Fixed: Hamal will often say more shrines need to be corrupted even after all shrines are done. 
+- Fixed: Added missing flags to some outfits to prevent neck gap
 
 Version 1.2.8 - 2015-12-22
 
