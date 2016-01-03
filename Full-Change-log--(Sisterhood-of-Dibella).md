@@ -1,12 +1,15 @@
-Version 1.2.9 - 2015-12-31
+Version 1.2.9c - 2016-01-03
 
 - Added: Complete Chapter 2 - redemption branch 
 - Added: Disable Initiation topics once Corruption or Redemption quests have started 
 - Added: Remove children from some quest related topics 
 - Added: Disable Fjotra/Hamal bound pose if sexlab anim is running 
+- Added: Renamed folder structure for custom outfits for sisters
+- Added: Missing journal entries for Corruption/Redemption quests
 
-- Fixed: Hamal will often say more shrines need to be corrupted even after all shrines are done. 
+- Fixed: Hamal will often say more shrines need to be corrupted even after all shrines are done (hopefully done this time)
 - Fixed: Added missing flags to some outfits to prevent neck gap
+- Fixed: Link new AI packages for Anwen/Fjotra to quest aliases instead of NPCs
 
 Version 1.2.8 - 2015-12-22
 
