@@ -57,4 +57,54 @@ Note: (M/F) indicates steps available when player is using a Male character (M) 
 * (M/F) Talk to Svana again for the big reveal. You are left with two choices - leaving the temple of Dibella corrupted or halting the corruption.
 * (M/F) Go back to the temple in Markarth to see the results of your choice. If you chose corruption, check out the underground baths for a surprise. If you stopped the corruption, the sister's outfits will reflect the change.
 
-[End of Chapter 1.... Chapter 2 is under development]
+[I need to clean up the walkthrough after this point. Here a development notes and quest stages for now.]
+
+## Corruption
+
+* (M/F) 5- Talk to Svana again when you are ready.
+* (M/F) 10- Talk to Haelga and corrupt her
+* (M/F) 19- Haelga is now in the service of Sanguine
+* (M/F) 20- Go to Dawnstar and seduce sister Moira
+* (M/F) 21- Bring some Honningbrew Mead to keep Sister Moira warm
+* (M/F) 29- Sister Moira is now Sanguine's wench
+* (M/F) 30- Go to Solitude and seduce sister Ophelia
+* (M/F) 31- Talk to Rorlund about his wife
+* (M/F) 32- Show Rorlund your devotion to Sanguine
+* (M/F) 33- Convince Silana Petrea to become a novice of Dibella
+* (M/F) 34- Convince Sister Ophelia to help with Rorlund
+* (M/F) 35- Convince Freir to accept ancient Dibellan rites
+* (M/F) 36- Talk to Rorlund again
+* (M/F) 39- Sister Ophelia is now Sanguine's holy whore.
+* (M/F) 40- Go to the shrine near Old Hroldan and seduce sister Marianne
+* (M/F) 41- Convince  Sister Marianne to strip
+* (M/F) 42- Convince  Sister Marianne to get bound to the pole
+* (M/F) 43- Sister Marianne is now Sanguine's roadside harlot
+* (M/F) 50- Once the shrines are corrupted, go to Markarth and talk to Mother Hamal to complete Fjotra's corruption
+* (M/F) 51- Join Mother Hamal and the Sybil on the first floor of the Temple.
+* (M/F) 59- The Sybil of Dibella is now Sanguine's Concubine
+
+
+## Redemption
+
+* (M/F) 5- Talk to Haelga again when you are ready.
+* (M/F) 10- Find Haelga's Traveling sister hood
+* (M/F) 12- Track down Svana in the Ratways
+* (M/F) 14- Bring the hood back to Haelga
+* (M/F) 20- Find 10 Daggerfall clovers and bread a wreath for Sister Senna
+* (M/F) 30- Talk to Fjotra
+* (M/F) 40- Find a token from Fjotra's past in her childhood home and bring it back to her.
+* (M/F) 49- Return to Fjotra
+* (M/F) 50- Find a token from Sister Orla's past in Jorrvaskr and bring it back to her
+* (M/F) 55- Return to Orla
+* (M/F) 59- Return to Fjotra
+* (M/F) 60- Find a token of Sister Anwen's past and bring it back to her.
+* (M/F) 61- Anwen is too far gone. Maybe there's something in her quarters?
+* (M/F) 62- Find Avrusa Sarethi and talk to her
+* (M/F) 65- Return to Anwen with the replica of the Grace of Dibella
+* (M/F) 69- Return to Fjotra
+* (M/F) 70- Meet Sister Eda at the hot springs near Darwater Crossing 
+* (M/F) 72- Find a copy of Sister Eda's lost poetry and bring it back to her.
+* (M/F) 75- Return to Eda
+* (M/F) 79- Return to Fjotra
+* (M/F) 80- Talk to Mother Hamal when she is in the underground baths
+* (M/F) 90- Talk to Fjotra about the Temple
