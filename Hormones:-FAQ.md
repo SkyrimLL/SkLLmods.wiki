@@ -1,4 +1,4 @@
-## I wanted to try the transgender thing in here(Hormones) but when I had sex with Honey(the npc you added near Lovers Stone) as a male it changed the body to female but..... the head was stuck in... male form.... Any idea why this happened?
+## When i turn my male character into a bimbo ... the body changes .... but the head stays the same.
  
 Did you install [consoleUtil](http://www.loverslab.com/files/file/2003-consoleutil/)?
  
