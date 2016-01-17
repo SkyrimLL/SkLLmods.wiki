@@ -22,6 +22,6 @@ This personal compilation of Skyrim mods created for LL includes:
 * [Download link](http://www.loverslab.com/files/file/1061-sexlab-stories-2015-06-13/)
 
 ### [SexLab Dibella Sisterhood and Sisters customization add-on](http://www.loverslab.com/topic/21873-the-sisterhood-of-dibella-2015-03-14/)
-* [Next version - 1.2.8](https://github.com/SkyrimLL/SkLLmods/milestones/Sisterhood%201.2.8)
+* [Next version - 1.3](https://github.com/SkyrimLL/SkLLmods/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sisterhood+1.3%22)
 * [Backlog](https://github.com/SkyrimLL/SkLLmods/issues?q=is%3Aopen+label%3ASisterhood+no%3Amilestone)
 * [Download link](http://www.loverslab.com/files/file/392-the-sisterhood-of-dibella-2015-06-14/)
