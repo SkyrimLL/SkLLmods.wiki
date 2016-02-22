@@ -1,3 +1,22 @@
+Version 1.3 - 2016-02-22
+
+- Added: dialogues to NPCs in Dark Water Crossing to orient player to hotspring and Sister Eda 
+- Added: better notification about perks granted by the Sybil 
+- Added: Disable visit to Dreamworld when sleeping in Temple after purification quest Compatibility 
+- Added: Make svana corrupted more powerful Compatibility
+- Added: diversity to animation roles for celebrating Sanguine (Corruption) 
+- Added: Limit 'can you make me beautiful' to senna and traveling sisters only 
+- Added: Prevent same NPC from giving multiple answers/hints about svana (redemption quest) 
+- Added: Replace references to 'end of chapter 1' from quest description 
+
+- Fixed: Remove Hamal from topic 'What do you think of Hamal?' 
+- Fixed: Corrupted Anwen should have a bound pose 
+- Fixed: Fix typos 
+- Fixed: Update relationship to slave if player force celebration of Sanguine on NPC 
+- Fixed: Last stage of corruption quest is not properly cleared from journal 
+- Fixed: Reading quest related books should not trigger quest stages before quest is really started 
+
+
 Version 1.2.9c - 2016-01-03
 
 - Added: Complete Chapter 2 - redemption branch 
