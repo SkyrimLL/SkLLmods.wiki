@@ -28,6 +28,8 @@ Note: (M/F) indicates steps available when player is using a Male character (M) 
 
 ### Gift of Charity
 
+* (M/F) After saving the Sybil, make sure you drink from the altar to receive the Agent of Dibella perk. Talk to the Sybil and offer to help with her education (or wait until she receives two lessons from Hamal).
+
 * (M/F) After a few lessons with the Fjotra, ask Senna how the Sybil is doing. She will tell you she is concerned and will ask you to help with her education. First, you will have to teach her about selflessness. Earn a Gift of Charity (by giving gold to a beggar) and talk to the Sybil while you are under the effect of the blessing.
 
 ### Artistic education
