@@ -4,7 +4,7 @@ This is because the custom characters used in the quests need an advanced skelet
 
 Look for XP32 Maximum Skeleton (XPMS) or XPMS Extended [on Nexus](http://www.nexusmods.com/skyrim/mods/searchresults/?quicksrc_name=XPMS&quicksrc_auth=Author&quicksrc_game=110)
 
-## I just met E.l.l.E and i couldn't find a way to free her from bindings and get her on her feet. I know that she's in progress, i've also read that 'flick belly button' needs puppetmaster, but since i have no clue what that button is supposed to do... What do i need to get the oil and finish the quest? Or is that unimpossible atm?
+## I just met E.l.l.E and i couldn't find a way to free her from bindings and get her on her feet. I know that she's in progress, i've also read that 'flick belly button' needs puppetmaster, but since i have no clue what that button is supposed to do... What do i need to get the oil and finish the quest? 
 
 When she is on the ground, E.L.L.E needs sex to recharge her batteries. Tweak her nipples to initiate sex or use other SexLab mods to get her started.
 
