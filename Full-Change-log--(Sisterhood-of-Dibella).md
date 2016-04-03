@@ -1,3 +1,12 @@
+Version 1.3.1 - 2016-04-03
+
+- Added: recipes to craft simple wreath and traveling sister hood 
+- Added: sisters clothing to Temple containers 
+- Added: more variations to Traveling Sisters NPC template
+
+- Fixed: missing quest conditions to Sister Eda book 
+- Fixed: Troubleshoot sister Eda dialogue at hot springs 
+
 Version 1.3 - 2016-02-22
 
 - Added: dialogues to NPCs in Dark Water Crossing to orient player to hotspring and Sister Eda 
