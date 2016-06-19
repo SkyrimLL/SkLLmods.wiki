@@ -1,17 +1,17 @@
 
-**- blog post with TAZ settings**
+- **blog post with TAZ settings**
 
 ***
 
-**- expand SD+ / Dialogues beast masters**
-**- Rewrite SD+ outfit system as racial overrides**
+- **expand SD+ / Dialogues beast masters**
+- **Rewrite SD+ outfit system as racial overrides**
 - release SD+ +1
 
 ***
 
 - rework fetish system with mod events and daily task
 - test on red wave quest
-**- fix bugs for nord queen (sex alerts), red wave (bounty alerts)**
+- **fix bugs for nord queen (sex alerts), red wave (bounty alerts)**
 - add skin support for nord queen + custom items and quest stages
 - release stories 0.9
 
