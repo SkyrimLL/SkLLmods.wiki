@@ -1,34 +1,39 @@
 
-- **blog post with TAZ settings**
+- **Blog post with TAZ settings**
 
 ***
 
-- **expand SD+ / Dialogues beast masters**
+- **Expand SD+ / Dialogues beast masters**
 - **Rewrite SD+ outfit system as racial overrides**
-- release SD+ +1
+- **Release SD+ 3.5**
+
+- **Hormones - NiO edition**
+- **Fix bugs for hormones (black hair)**
+- **Release Hormones 2.0.5**
+
+- **Add full crawling animations and awareness system for other mods**
+- **Release SD+ 3.5.1**
 
 ***
 
-- rework fetish system with mod events and daily task
-- test on red wave quest
+- Rework fetish system with mod events and daily task
+- Test on red wave quest
 - **fix bugs for nord queen (sex alerts), red wave (bounty alerts)**
-- add skin support for nord queen + custom items and quest stages
-- release stories 0.9
+- Tdd skin support for nord queen + custom items and quest stages
+- Release stories 0.8.2
 
 ***
 
-- Hormones - NiO edition
-- fix bugs for hormones (black hair)
-- add fat/athletic skins
-- Release Hormones +1
+- Set up parasites as Devious Devices
+- Set up infection / cure system
+- Basic quest to find meta parasite
+- Release SexLab Parasites 0.1
 
 ***
 
 - Chaurus queen quest: 2 mod events
 - Chaurus egg tender (prologue) - harvest eggs for shaman, dream of the Queen if EC impregnated
 - Brood maiden (actual start) - find new mate, get impregnated, dream of the Queen
-- add parasites to Devious stories
-- necromancer pet start / quest for memory and fire atronach effect / test compatibility with DDi 3.0 mod events
 - Release devious stories +1
 
 ***
@@ -64,4 +69,10 @@
 
 ***
 
+- Necromancer pet start / quest for memory and fire atronach effect / test compatibility with DDi 3.0 mod events
 - Release Dialogues +2 / Stories +3
+
+***
+
+- add fat/athletic skins
+- Release Hormones +1
