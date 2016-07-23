@@ -18,8 +18,8 @@
 
 - Rework fetish system with mod events and daily task
 - Test on red wave quest
-- **fix bugs for nord queen (sex alerts), red wave (bounty alerts)**
-- Tdd skin support for nord queen + custom items and quest stages
+- **Fix bugs for nord queen (sex alerts), red wave (bounty alerts)**
+- Add skin support for nord queen + custom items and quest stages
 - Release stories 0.8.2
 
 ***
