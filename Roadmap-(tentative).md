@@ -11,8 +11,10 @@
 - **Fix bugs for hormones (black hair)**
 - **Release Hormones 2.0.5**
 
-- **Add full crawling animations and awareness system for other mods**
-- **Release SD+ 3.5.1**
+***
+
+- Add full crawling animations and awareness system for other mods
+- Release SD+ 3.5.1
 
 ***
 
