@@ -25,3 +25,8 @@ This personal compilation of Skyrim mods created for LL includes:
 * [Next version - 1.3](https://github.com/SkyrimLL/SkLLmods/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sisterhood+1.3%22)
 * [Backlog](https://github.com/SkyrimLL/SkLLmods/issues?q=is%3Aopen+label%3ASisterhood+no%3Amilestone)
 * [Download link](http://www.loverslab.com/files/file/392-the-sisterhood-of-dibella-2015-06-14/)
+
+### [SexLab Parasites - Kyne's Blessing](http://www.loverslab.com/topic/68035-sexlab-parasites-kynes-blessing-2016-10-10/)
+* [Next version - 0.3](https://github.com/SkyrimLL/SkLLmods/milestone/34)
+* [Backlog](https://github.com/SkyrimLL/SkLLmods/issues?utf8=%E2%9C%93&q=is%3Aopen%20label%3AParasites%20no%3Amilestone%20)
+* [Download link](http://www.loverslab.com/files/file/3289-sexlab-parasites-kynes-blessing-2016-10-15/)
