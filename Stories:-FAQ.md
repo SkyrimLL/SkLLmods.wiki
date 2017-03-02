@@ -30,3 +30,30 @@ The puppet master option is there only if you want to receive extend the range o
 You will be able to pose her, force her into various types of sexual activities, tune her follower behavior, etc.
 
 The oil is used to upgrade her appearance. Look at recipes on the tanning rack. You will have to find human flesh, dwemer oil and a dynamo core to create spare parts for her. The next version will also accept leather as an alternative to human flesh.
+
+## How to become a cow girl in Stories ?  
+ 
+Make sure you have Stories Devious installed on top of Stories.
+ 
+Leonara and her husband should have a dialogue 'about your cows' (or something like that).
+ 
+She will tell you first to milk one of her cows. After milking her cows enough times, you will get a bottle of milk from them.
+Give the bottle back to Leonara and she will ask you to help her out.
+If you are female, she will put a harness on you and force you to produce milk for her.
+If you are male, she will give you a harness and ask you to use it on a follower.
+ 
+You can also put on one of the harness you will find laying around.
+ 
+The milking system works like this:
+ 
+- if you are lactating (from wearing a harness or from another mod like Hormones or Parasites), you will naturally produce milk. With each sex act, you will have a chance of increasing your milk level. When your milk level is high enough, you will spill the milk during an orgasm.
+ 
+- wearing a manual harness will increase the chance to produce milk during sex acts.
+ 
+- wearing an automatic harness will make you produce milk with each sex act.
+ 
+- wearing either harness will produce a bottle of milk during orgasm, otherwise the milk will be wasted on your chest
+ 
+- using a static milking machine will make that process a lot faster and will produce a bottle with only a few sittings instead of several sex acts.
+ 
+If you stop using a harness, you will still have good chances to produce milk for a while because of the levels of lactation hormones in your system. They reduce a little more each day, unless you start wearing a harness again.
