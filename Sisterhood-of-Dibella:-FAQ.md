@@ -33,3 +33,9 @@ Places to investigate include:
 - Belethor's store in Whiterun
 - A farm house in Dragon's Bridge
 - Somewhere in Hob's Fall Cave
+
+## What does the flower next to the altar at the temple do?
+
+When you activate the flower, you will see an option about male character turning into female when you receive the Agent of Dibella perk.
+
+That option only works if you have Hormones installed as well. It is a way to trigger Hormones curses as part of another story.
