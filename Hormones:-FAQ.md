@@ -1,3 +1,25 @@
+## How to get started with all these sliders and options?
+
+The default settings are meant to show results quickly and to be used with the idea that more sex = less weight and larger boobs.
+ 
+Depending on your body shape, you may want to adjust a few things:
+ 
+- number of sex acts for High sex activity. The larger the value, the more progressive the changes.
+- number of days without sex for Low sex activity. 
+- the modifiers for each node. Since the default of NiOverride is to be multiplicative, keep these mods as close to 1 as possible for small changes (for example, 1.1 for small increases and 0.9 for small decreases)
+- the modifier for the weight is additive by default. A negative value will cause a decrease in weight and a positive value will be an increase.
+- check Node balancing if you are using Beeing Female, Estrus Chaurus and/or Parasites to adjust max sizes automatically or leave it unchecked if you want a hard limit to the max sizes of the nodes.
+ 
+As a rule of thumb, weight change is applied only once a day (midnight) and is calculated based on the overall sex activity that day. Node scales are changed after sex by a small amount each time, and after midnight, also based on the overall activity that day.
+ 
+Some events amplify the changes - pregnancy or being a succubus for example.
+ 
+The hair color setting is there only for certain events, like the Bimbo quest (blonde) or my upcoming Sanguine quest (red). You shouldn't get hair color changes after sex.
+ 
+If you have multiple mods using NiOverride, I HIGHLY recommend taking the time to edit the ini file to 'Largest' mode instead of the default 'Multiplicative'. That will keep you from oversized body parts.
+ 
+See this for details: https://www.loverslab.com/topic/53219-sexlab-inflation-framework/?page=46
+
 ## When i turn my male character into a bimbo ... the body changes .... but the head stays the same.
  
 Did you install [consoleUtil](http://www.loverslab.com/files/file/2003-consoleutil/)?
