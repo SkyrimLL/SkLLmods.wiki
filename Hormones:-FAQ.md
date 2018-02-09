@@ -20,6 +20,18 @@ If you have multiple mods using NiOverride, I HIGHLY recommend taking the time t
  
 See this for details: https://www.loverslab.com/topic/53219-sexlab-inflation-framework/?page=46
 
+## What are the chances of the curses happening after sex with Honey or dremoras?
+
+If you have sex with Honey, you should get %100 chance of curse. Check if the curse is enabled in your menu if it doesn't happen and send me an error log if it keeps failing.
+
+With Dremoras, things go like this:
+
+- if player and dremora are both female, %10 chance of bimbo curse
+
+- if player is male and dremora female, %40 chance of bimbo curse and %0 chance of sex change curse to female
+
+- if player is female and dremora male, %40 chance of bimbo, %20 chance of transgender and %0 chance of sex change to male (unless you are pregnant from Estrus Chaurus, Beeing Female or Soul Gem Oven).
+
 ## When i turn my male character into a bimbo ... the body changes .... but the head stays the same.
  
 Did you install [consoleUtil](http://www.loverslab.com/files/file/2003-consoleutil/)?
@@ -58,5 +70,5 @@ Tats are managed by slavetats MCM menu and directly by script. They are not visi
 You should wait a few days for the full effects of the curse.
 Tats and curse effects are reapplied every few days in case you manage to get rid of the effects :)
 
-## Are there problem when i uninstall the mod? Becaus i think i messed a bit up.
+## Are there problem when i uninstall the mod? Because i think i messed a bit up.
 If you want to cleanly reinstall or uninstall the mod, I suggest you first use the Reset option in Hormones menu, then uncheck all the effects in the menu and only then, uninstall the mod and clean your save game.
