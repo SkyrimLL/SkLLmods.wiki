@@ -1,7 +1,7 @@
 ## SkyrimLL mods
 This personal compilation of Skyrim mods created for LL includes:
 
-* [Full list of modsat LoversLabs](https://www.loverslab.com/profile/159469-deepbluefrog/content/?type=downloads_file)
+* [Full list of mods at LoversLabs](https://www.loverslab.com/profile/159469-deepbluefrog/content/?type=downloads_file)
 
 ### [Sanguine debauchery +](http://www.loverslab.com/topic/24042-sd-sanguine-debauchery-enhanced-2014-08-31/) 
 * [Backlog](https://github.com/SkyrimLL/SDPlus/issues?utf8=%E2%9C%93&q=is%3Aopen+-label%3ADialogues+no%3Amilestone+)
