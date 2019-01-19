@@ -28,7 +28,7 @@ This personal compilation of Skyrim mods created for LL includes:
 * [Download link](http://www.loverslab.com/files/file/1061-sexlab-stories-2015-06-13/)
 
 ### [SexLab Dibella Sisterhood and Sisters customization add-on](http://www.loverslab.com/topic/21873-the-sisterhood-of-dibella-2015-03-14/) 
-* [Backlog](https://github.com/SkyrimLL/SkLLmods/issues?q=is%3Aopen+label%3ASisterhood)
+* [Backlog](https://github.com/SkyrimLL/SkLLmods/issues?q=is%3Aissue+is%3Aopen+label%3A%22Sisterhood+of+Dibella%22)
 * [Download link](http://www.loverslab.com/files/file/392-the-sisterhood-of-dibella-2015-06-14/)
 
 ### [SexLab Parasites - Kyne's Blessing](http://www.loverslab.com/topic/68035-sexlab-parasites-kynes-blessing-2016-10-10/) 
