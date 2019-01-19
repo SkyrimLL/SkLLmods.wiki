@@ -11,6 +11,10 @@ This personal compilation of Skyrim mods created for LL includes:
 * [Backlog](https://github.com/SkyrimLL/SDPlus/milestone/60)
 * [Download link](http://www.loverslab.com/files/file/1540-sexlab-dialogues-2015-06-13/)
 
+### [SexLab Parasites - Kyne's Blessing](http://www.loverslab.com/topic/68035-sexlab-parasites-kynes-blessing-2016-10-10/) 
+* [Backlog](https://github.com/SkyrimLL/SkLLmods/milestone/43)
+* [Download link](http://www.loverslab.com/files/file/3289-sexlab-parasites-kynes-blessing-2016-10-15/)
+
 ### [SexLab Alicia Painslut](http://www.loverslab.com/topic/19216-sexlab-alicia-painslut-2014-09-03/) 
 * [Backlog](https://github.com/SkyrimLL/SkLLmods/milestone/11)
 * [Download link](http://www.loverslab.com/files/file/209-sexlab-alicia-painslut-2015-06-13/)
@@ -31,6 +35,6 @@ This personal compilation of Skyrim mods created for LL includes:
 * [Backlog](https://github.com/SkyrimLL/SkLLmods/milestone/49)
 * [Download link](http://www.loverslab.com/files/file/392-the-sisterhood-of-dibella-2015-06-14/)
 
-### [SexLab Parasites - Kyne's Blessing](http://www.loverslab.com/topic/68035-sexlab-parasites-kynes-blessing-2016-10-10/) 
-* [Backlog](https://github.com/SkyrimLL/SkLLmods/milestone/43)
-* [Download link](http://www.loverslab.com/files/file/3289-sexlab-parasites-kynes-blessing-2016-10-15/)
+### [Family Ties](https://www.loverslab.com/topic/70423-family-ties-02-2018-12-20/) 
+* [Backlog](https://github.com/SkyrimLL/SkLLmods/milestone/50)
+* [Download link](https://www.loverslab.com/files/file/3490-family-ties-02-2018-12-20/)
