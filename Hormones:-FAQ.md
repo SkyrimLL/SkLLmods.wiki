@@ -44,6 +44,20 @@ You can still run the bimbo quest but you will have to set the gender of your ch
  
 What I usually do is, when Racemenu appears after the curse is cast, I switch race from Bimbo to Nord to Bimbo again, and gender from Male to Female (or Female to Male to Female again if you have consoleUtil). That seems to clear most of the ugly effects from bad face presets.
 
+## So, about how long does it take for the final bimbo stage to trigger now? 
+
+Anyway, thanks for the update. Looking forward to testing it out more thoroughly later on.
+
+The final stage should happen after 5 days or so, and the transformation should be refreshed every day.
+
+After 15 days from your transformation, you will get a daily chance of being permanently transformed into a Bimbo.
+
+The percent chance of that happening is your Bimbo Hormones. Get your hormone near 100% and it will happen right away.
+
+You can keep your Bimbo hormone up by doing things bimbo love to do - sex mostly. Oral, anal and vaginal sex in that order impact on the hormone.
+
+Also, remember your hormone level will decrease a little bit each day, so better keep at it to be safe.
+
 ##  I started this mod when my body was already a bit scaled (milkmod and cursed loot). Did hormones now saved it for the "1.0" shape?
 Hormones saves your original state and race. Depending on how you start your game, or if you have to use ShowRacemenu and change race after Hormones starts, you may have to force a reset of the default state (use Set default shape) in the menu.
 
