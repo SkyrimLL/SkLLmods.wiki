@@ -48,3 +48,16 @@ Bimbos don't get to switch to the male gender.
 
 # Transgender Transformation
 
+## For Males
+
+When Metabolism reaches 50, Male hormone is over 50 and Female hormone is over 50, the character starts losing weight: Growth hormone is reduced and actual weight is reduced as well.
+
+When Metabolism reaches 80, Female hormone is over 80 and Male hormone is over 80, and their weight is lower than 10, their cock start shrinking over time (There is no real transgender option for males other than their cock shrunk down to a minimal size)
+
+## For Females
+
+When Metabolism reaches 50, Male hormone is over 50 and Female hormone is over 50, the character starts losing weight: Growth hormone is reduced and actual weight is reduced as well.
+
+When Metabolism reaches 80, Female hormone is over 80 and Male hormone is over 80, and their weight is lower than 10, their breasts and butt start shrinking over time. Once they have lost their shape, the TG curse is triggered, adding a SoS addon for females.
+
+ 
