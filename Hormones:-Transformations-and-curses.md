@@ -27,3 +27,24 @@ When Metabolism reaches 90 and Bimbo hormone is over 90, the full Bimbo curse ma
 For male characters, once their cock has shrunk close to minimal size.
 For female characters, there is a random chance of the curse happening based on the value of the Bimbo hormone (or a 10% chance of the curse not happening that time).
 	
+# Sex Change Transformation
+
+The Bimbo transformation involves mainly two hormones - the Bimbo hormone and the Metabolism hormone.
+
+## For males
+
+When Metabolism reaches 50, Female hormone is over 50 and Male hormone is under 50, the character starts losing weight: Growth hormone is reduced and actual weight is reduced as well.
+
+When Metabolism reaches 80, Female hormone is over 80 and Male hormone is under 20, their cock starts shrinking over time. 
+Once the cock size is minimal, the sex change is triggered.
+
+## For females
+
+When Metabolism reaches 50, Male hormone is over 50 and Female hormone is under 50, the character starts losing weight: Growth hormone is reduced and actual weight is reduced as well.
+
+When Metabolism reaches 80, Female hormone is over 80 and Male hormone is under 20, their breasts and butt start shrinking over time. 
+Once their breast size is minimal, the sex change is triggered.... unless they are a Bimbo.
+Bimbos don't get to switch to the male gender.
+
+# Transgender Transformation
+
