@@ -13,9 +13,12 @@ The warlock is the victim of a failed ritual. Find the Black Moon Ritual book ne
 The hunters will welcome you to their feast and their gear if you really join them.
 
 # Smaller stories and tweaks 
-## NPCs relationships and schedule changes in Whiterun (Alvor, Adrianne and her father) and Dragons Bridge (the Lylieve family)
-## Ruins of farms and forts aligned with how Eastmarch is portrayed in the Elder Scrolls Online game.
-## Various rumors in dialogues with hints to Lore and characters from mods that you may or may not have installed.
+## NPCs relationships and schedule changes 
+Mostly in Whiterun (Alvor, Adrianne and her father) and Dragons Bridge (the Lylieve family). _I have more tweaks in mind for Riften at some point._
+## Ruins of farms and forts 
+Added clutter to align with how Eastmarch is portrayed in the Elder Scrolls Online game.
+## Various rumors in dialogues 
+Talking to NPCs around Skyrim will bring you hints to Lore and characters from mods that you may or may not have installed.
 
 # Stories 
 ## E.L.L.E the SexBot (in Stories) 
