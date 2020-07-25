@@ -24,11 +24,39 @@
 
 # Chapter 1: The Brood Maiden
 
--
+- Talk to Lastelle and offer to help her protect her "babies"
+- Collect scattered Chaurus eggs (at least 15)
+- Go to Morthal and bring back a book about the Chaurus from Lastelle's mother's shop
+- Prepare vials of Chaurus Pheromones and use them to capture a Chaurus Stud (north of the abandonned shack)
+- Bring the Chaurus Stud to Lastelle
+- Lastelle sends you to Whiterun to ask Danica about mating with the Chaurus
+- Return to Lastelle and find her inside a cave under the mound where you first met her
+- Lastelle asks you to find her more Chaurus eggs (up to 100)
+- Lastelle asks you to find more books from the same author as the book about the Chaurus (Alicia Du'Skrimall)
+- Go to the Apothecary in Solitude and follow the clues to Dragon Bridge, Karthwasten and from there, the abandonned fort of Harmugstahl 
+- Explore the fort and recover lab notes from Alicia Du'Skrimall (previous occupant of the fort)
+- Return to Lastelle with the lab notes and a strange trinket - a Seed Stone
+- Lastelle asks you to follow the footsteps of Alicia Du'Skrimall and go to Blackreach to find more notes she left behind in Sinderion's lab
+- Head south of Winterhold for a hole in the ground called the Sightless Pit
+- There, fight your way through Falmers and Chaurus to the altar of the Temple of Xrib (look around the altar to find another passage to Blackreach itself)
+- Once you land in Blackreach, Sinderion's lab is nearby
+- Recover the notes (and another Seed Stone) and head back to the surface using the nearby elevator
+- Back to Lastelle's cave, discover what happened to Lastelle in your absence (spoilers!)
 
 # Chapter 2: Kyne's Blessing
 
-- 
+- Go to Danica to tell her about Lastelle
+- If you have a male character, this is the end of the story
+- If you have a female character, talk to Danica to help Lastelle further
+- Danica will first ask you to retrieve Nettlebane and heal the Gildergreen if you haven't done so
+- Danica asks you to go sleep in caves until you get infected with BOTH a face hugger and a hip hugger 
+- Bring them back to Danica. She will remove your hip hugger and use it as a face hugger for herself
+- Follow Danica in the underground Sanctuary below the Temple of Kynareth. The face huggers will help you resist the poisonous gas in the Sanctuary.
+- Find and remove the source of the corruption on the Elder Roots inside the Sanctuary
+- Return to Danica when you are done and ask her about the Elder Roots
+- Go back to the Sanctuary and talk to the Elder Roots
+- Collect the ingredients necessary for Kyne's Blessing, a powerful ritual that will help you make full use of the Seed Stone
+- [ this is end of the quest as of 2020-07-25]
 
 # Chapter 3: The Queen of Chaurus
 
