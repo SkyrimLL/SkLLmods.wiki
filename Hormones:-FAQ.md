@@ -75,6 +75,14 @@ The idea is that these characters infect the player with primordial energy from 
 You can track down Dremora outcasts and ask them for a cure.
 Note that after a certain stage of Succubus or if you are pregnant, they will refuse to cure you.
 
+The latest version of Hormones allows you to brew tonics to increase your Growth and Metabolism hormones. You can find a book of recipes in Anise's Cabin west of Riverwood. 
+
+Outside of that, you can trigger the change in a few ways:
+
+* find and free Honey on a small island of Lake Rumare. Sex with her will mess up your hormones and push the transformation forward.
+* have sex with one of the Outcasts in the game. Look for them in Dragon's bridge and Kynesgrove, or randomly in dungeons or on the road.
+* have sex with Dremoras or Falmers. Mods like Sanguine Debauchery allows you to be enslaved to Falmers and adds Sanguine as a character you can have sex with. This should work with most mods that add Dremora followers or make these races friendly for example.
+
 ##  I get another body (normaly COS when naked and CT77 when clothes and so on) when turned into a bimbo. I don't know what for a body that is but how to i fix that?
 You will have to extract the Hormones folders for meshes and textures from the BSA file and overwrite the files with files from your usual shape (and respecting the same name as used by Hormones).
 No need to pack everything again into a BSA file ... folders inside the Data folder take priority over BSA files.
