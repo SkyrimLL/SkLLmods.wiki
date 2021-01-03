@@ -39,3 +39,38 @@ Places to investigate include:
 When you activate the flower, you will see an option about male character turning into female when you receive the Agent of Dibella perk.
 
 That option only works if you have Hormones installed as well. It is a way to trigger Hormones curses as part of another story.
+
+## How can I customize the sister's outfits or the Agent of Dibella armor?
+
+Here is how you can change the Agent of Dibella outfit.
+
+Suppose you want to change it with the armor from [Northern Priestess](https://www.nexusmods.com/skyrim/mods/65344?tab=description)
+
+1- Download and install Northern Priestess. That will give you access to the full array of jewelry from that mod and it will install the textures you need.
+
+2- Go to: <skyrim install folder>\Data\meshes\clothes\Northern Priestess
+
+3- Select the body pieces you want - for example Half robe
+
+4- Copy the files Robe-Half_0.nif and Robe-Half_1.nif to the Sisterhood folder: <Skyrim installation folder>\Data\Meshes\armor\SL_Dibella
+
+5- Delete the dibella_sisterf_0.nif and dibella_sisterf_1.nif files
+
+6- Rename Robe-Half_0.nif to dibella_sisterf_0.nif
+
+7- Rename Robe-Half_1.nif to dibella_sisterf_1.nif
+
+Reload the game and your Agent of Dibella armor should be replaced by the body armor from Northern Princess.
+
+
+You can do the same to replace the meshes for the Sisters with other types of armor by looking into these folders:
+
+<Skyrim installation folder>\Data\Meshes\armor\SL_Dibella_Sisters\fjotra_corrupted
+
+<Skyrim installation folder>\Data\Meshes\armor\SL_Dibella_Sisters\fjotra_pure
+
+<Skyrim installation folder>\Data\Meshes\armor\SL_Dibella_Sisters\sister_corrupted
+
+<Skyrim installation folder>\Data\Meshes\armor\SL_Dibella_Sisters\sister_pure
+
+ 
