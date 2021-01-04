@@ -20,6 +20,11 @@ If you have multiple mods using NiOverride, I HIGHLY recommend taking the time t
  
 See this for details: https://www.loverslab.com/topic/53219-sexlab-inflation-framework/?page=46
 
+## Which Hormones are defined and what do they do?
+
+[See the table at this page ](https://www.loverslab.com/topic/22195-sexlab-hormones-december-2020/page/160/?tab=comments#comment-3244981) for more details.
+
+
 ## What are the chances of the curses happening after sex with Honey or dremoras?
 
 If you have sex with Honey, you should get %100 chance of curse. Check if the curse is enabled in your menu if it doesn't happen and send me an error log if it keeps failing.
