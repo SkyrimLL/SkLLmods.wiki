@@ -22,7 +22,7 @@ See this for details: https://www.loverslab.com/topic/53219-sexlab-inflation-fra
 
 ## Which Hormones are defined and what do they do?
 
-[See the table at this page ](https://www.loverslab.com/topic/22195-sexlab-hormones-december-2020/page/160/?tab=comments#comment-3244981) for more details.
+[See the table at this page ](https://www.loverslab.com/topic/22195-sexlab-hormones-december-2020/?tab=comments#comment-548029) for more details.
 
 
 ## What are the chances of the curses happening after sex with Honey or dremoras?
