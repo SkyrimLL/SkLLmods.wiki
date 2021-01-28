@@ -56,10 +56,23 @@
 - Return to Danica when you are done and ask her about the Elder Roots
 - Go back to the Sanctuary and talk to the Elder Roots
 - Collect the ingredients necessary for Kyne's Blessing, a powerful ritual that will help you make full use of the Seed Stone
-- [ this is end of the quest as of 2020-07-25]
+- Complete the Ritual and talk to Danica afterwards
 
 # Chapter 3: The Queen of Chaurus
 
-- 
+- Brew a potion of Spider pheromones and mate with a Spider
+- Wait a few days for the effects to start kicking in (play for a few days... don't use the wait button)
+- Talk to Danica about what happened
+- Seek advice from the Elder Roots about what to do next
+- Brew a potion of Chaurus pheromones and mate with a Chaurus
+- Report back to the Elder Roots about the effects of the Chaurus on the Seed
+- Equip both your new Chaurus Armor and Mask and talk to the Elder Roots again
+- Go to the Shrouded Grove and talk to the Elder Root avatar there
+- Go to the nursery under Frostflow Lighthouse and talk to the Elder Root avatar there
+- Jump into the waterfall to Blackreach and follow the trail of chaurus eggs and red Nirnroots to the statue of the Mother and the dimensional rift
+- Go through the rift and talk to the Queen of Chaurus
+- Pick up the key from the corpse near the Queen and return to the Silent City in Blackreach
+- Find and activate the Tonal Device using the key
+- Kill the Queen when she appears on Skyrim's side of the Rift
 
 
