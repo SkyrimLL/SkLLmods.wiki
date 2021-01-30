@@ -28,7 +28,7 @@ If you have certain ingredients in your inventory when you cast the spell, you w
 
 After talking to Danica and the Elder Roots about your new powers, you will be invited to the main course - mating with a chaurus.
 
-**Chaurus Armor -** This will unlock the Queen of Chaurus Armor, a full body suit similar to a Light Armor. 
+**Chaurus Armor -** This will unlock the Queen of Chaurus Armor, a full body suit similar to a Light Armor with Enchantments (Resistance to poison).
 
 **Spawn Chaurus -** The armor will also grant you similar spells using chaurus eggs to summon a chaurus ally to help you in battle or special spiders - glowing, mind control and oil.
 
@@ -40,11 +40,11 @@ After talking to Danica and the Elder Roots about your new powers, you will be i
 
 ## Part 4 - The Chaurus Queen
 
-You will have to discover where the Queen is located and hear her story. Once you find her, a final scene will allow you to take her place and become the new queen yourself, with the perks that will come with that. That will grant you a final armor - a full Queen of Chaurus body, similar to Heavy Armor. With a separate power to get an armored mask.
+You will have to discover where the Queen is located and hear her story. Once you find her, a final scene will allow you to take her place and become the new queen yourself, with the perks that will come with that. 
 
-**Queen Body Armor -** The armor comes with enchantments - glow in the dark
+**Queen Body Armor -** That will grant you a final armor - a full Queen of Chaurus body, similar to Heavy Armor. The armor comes with enchantments - glow in the dark, disease resistance.
 
-**Queen Mask -** The mask comes with enchantments as well - waterbreathing
+**Queen Mask -** With a separate power to get an armored mask. The mask comes with enchantments as well - waterbreathing
 
 **Acid Spit -** The final form comes with an Acid Spit power, a potent corrosive attack. 
 
