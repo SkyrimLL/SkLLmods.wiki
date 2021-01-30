@@ -1,3 +1,5 @@
+`This section includes spoilers about the Queen of Chaurus quest in Parasites`
+
 After the Ritual of Kyne's Blessing is complete, here is what to expect.
 
 ## Part 1 - Incubation
