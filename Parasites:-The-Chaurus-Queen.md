@@ -52,4 +52,4 @@ You will have to discover where the Queen is located and hear her story. Once yo
 
 **Flight -** If you have additional mods installed (Animated Dragon Wings, Real Flying or Ultimate Animated Wings), the Chaurus Queen form will grant you actual wings. An option in MCM allows you to keep or remove the wings after the Chaurus Queen Body is removed.
 
-**Breeding -** One of the perks will be to be able to mate with chaurus and produce your own eggs finally. There too I will try to get bigger and meaner chaurus to help you, and maybe even summoning a real spawn infestation.
+**Breeding -** You will be able to mate with chaurus and produce your own eggs finally.  
