@@ -1,10 +1,12 @@
 ### Prelude - CCAS start as captured by Falmers (Chillwind depths)
+Requires [Content Consumer's Alternate Starts (CCAS)](https://www.loverslab.com/topic/60586-content-consumers-alternate-starts/?tab=comments#comment-1528814)
 
 - Find the expedition journal on one of the corpses and bring it to Lami, in Morthal
 - Talk to Lami until she asks you to find her daughter
 - Find Lastelle north of Morthal and talk to her to get started with Chapter 1: The Brood Maiden
 
 ### Prelude - CCAS start as a Brood Maiden
+Requires [Content Consumer's Alternate Starts (CCAS)](https://www.loverslab.com/topic/60586-content-consumers-alternate-starts/?tab=comments#comment-1528814)
 
 - Start with Lastelle as your childhood friend 
 - Talk to her to get started with Chapter 1: The Brood Maiden
