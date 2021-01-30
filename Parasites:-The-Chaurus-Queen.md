@@ -6,13 +6,13 @@ The Seed Stone planted inside you is changing your body in many ways. Consider i
 
 **- Vaginal flare:** The Seed will extend an appendage outside of your womb which will act as a vaginal plug.
 
-**- Skin flare: ** Feelers will extend through orifices in your nipples and on your chest. The feelers will make it impossible to wear clothes until the flare is over.
+**- Skin flare:** Feelers will extend through orifices in your nipples and on your chest. The feelers will make it impossible to wear clothes until the flare is over.
 
 ## Part 2 - Heat
 
 You will test the capabilities of the Seed by brewing a potion of Spider pheromones and mating with a spider. 
 
-**Spider Pheromones - ** The Seed will absorb the pheromones and grant you new powers:
+**Spider Pheromones -** The Seed will absorb the pheromones and grant you new powers:
 
 - a detect life spell to track nearby spiders
 - a calm spell to calm spiders without having to brew new potions 
