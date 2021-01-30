@@ -1,3 +1,5 @@
+`This section includes spoilers about the Queen of Chaurus quest in Parasites`
+
 In a nutshell, the core story in Parasites is about the truth behind the Chaurus (not Chauri... there was no Chaurus in Latin language).
 
 A long time ago, Dwemers attempted one of their first boneheaded scientific experiments. 
