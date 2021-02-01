@@ -23,3 +23,17 @@ At the conclusion of the quest to become the new queen, the Dragonborn meets wit
 The tonal device actually casts an Unrelenting force spell on the glowing orb over the Silent City.. and summons Vulthuryol .. or rather, Vulthuryol reskinned as the Chaurus Queen (Truth 3: Vulthuryol wasn't cast out by the Dwemers because he was a dragon.. but because he was something else altogether).
 
 That allowed me to give some purpose to that weird dragon easter egg inside Blackreach.
+
+## About the Tentacle attacks when harvesting chaurus egg sacks.
+
+They are supposed to stop once you become the Chaurus Queen.
+
+The tentacle attacks are extensions of the Elder Roots. They are sprawling underground all over Tamriel.
+
+When she got stranded between worlds, the Chaurus Queen had a 'foot' in the door. As she started corrupting Blackreach with spores and glowing mushroom from her world, she got plugged in to the Elder Root and became one of their voices. 
+
+She hijacked the root network to protect her eggs when no chaurus were available. That is why you are likely to get attacked when harvesting eggs.
+
+Once you become the Queen, she isn't there to cause the attacks anymore.
+
+My plans will be some sort of epilogue to the main quest and reconnecting with the Elder Roots. You will be able to cause the attacks or maybe they will find new ways to attack you... we will see
