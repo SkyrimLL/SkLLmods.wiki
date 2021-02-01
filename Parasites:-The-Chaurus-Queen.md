@@ -59,4 +59,4 @@ You will have to discover where the Queen is located and hear her story. Once yo
 
 **Breeding -** You will be able to mate with chaurus and produce your own eggs finally.  
 
-Note: Don't forget to pick up the Dwemer explorer suit from the corpse in front of the Queen as you won't be able to get it after the conclusion of the quest. It comes with enchantments (Glow in the dark, Waterbreathing, Regenerate Health, Regenerate Stamina)
+Note: Don't forget to pick up the Dwemer explorer suit from the corpse in front of the Queen as you won't be able to get it after the conclusion of the quest. It comes with enchantments: Helmet (Glow in the dark, Waterbreathing), Cuirass (Regenerate Health, Regenerate Stamina), Gloves (Fortify Lockpicking), Boots (Fortify Sneak)
