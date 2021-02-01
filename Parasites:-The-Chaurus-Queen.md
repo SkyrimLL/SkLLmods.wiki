@@ -58,3 +58,5 @@ You will have to discover where the Queen is located and hear her story. Once yo
 **Flight -** If you have additional mods installed (Animated Dragon Wings, Real Flying or Ultimate Animated Wings), the Chaurus Queen form will grant you actual wings. An option in MCM allows you to keep or remove the wings after the Chaurus Queen Body is removed.
 
 **Breeding -** You will be able to mate with chaurus and produce your own eggs finally.  
+
+Note: Don't forget to pick up the Dwemer explorer suit from the corpse in front of the Queen as you won't be able to get it after the conclusion of the quest. It comes with enchantments (Glow in the dark, Waterbreathing, Regenerate Health, Regenerate Stamina)
