@@ -26,6 +26,8 @@ Once you receive their egg cluster, the Seed fertilizes them into individual eg
 
 If you have certain ingredients in your inventory when you cast the spell, you will get different spiders: fire, frost, shock, poison.
 
+**Use the Spawn Spiders spell at least once to help set things up for the quest.**
+
 ## Part 3 - Echos
 
 After talking to Danica and the Elder Roots about your new powers, you will be invited to the main course - mating with a chaurus.
@@ -39,6 +41,9 @@ After talking to Danica and the Elder Roots about your new powers, you will be i
 **Chaurus Brood -** The chaurus you spawn using chaurus eggs add up to your brood. You will be able to call and dismiss the brood using additional powers. An option in MCM allows you to control how many spawns in your brood.
 
 **Digestive Acid -** Finally, you will receive a power to spit out digestive fluids that will attack your enemies and let you absorb their health. There will be a random chance of the target be wrapped into a spider web cocoon for a few seconds.
+
+**Like with Spiders, Use the Spawn Chaurus spell at least once to help set things up for the quest.**
+
 
 ## Part 4 - The Chaurus Queen
 
