@@ -54,7 +54,8 @@ Requires [Content Consumer's Alternate Starts (CCAS)](https://www.loverslab.com/
 - Danica asks you to go sleep in caves until you get infected with BOTH a face hugger and a hip hugger 
 - Bring them back to Danica. She will remove your hip hugger and use it as a face hugger for herself
 - Follow Danica in the underground Sanctuary below the Temple of Kynareth. The face huggers will help you resist the poisonous gas in the Sanctuary.
-- Find and remove the source of the corruption on the Elder Roots inside the Sanctuary
+- Equip Nettlebane in either hand.
+- Find and remove the source of the corruption on the Elder Roots inside the Sanctuary while Nettlebane is equiped.
 - Return to Danica when you are done and ask her about the Elder Roots
 - Go back to the Sanctuary and talk to the Elder Roots
 - Collect the ingredients necessary for Kyne's Blessing, a powerful ritual that will help you make full use of the Seed Stone
