@@ -63,9 +63,18 @@ Requires [Content Consumer's Alternate Starts (CCAS)](https://www.loverslab.com/
 
 # Chapter 3: The Queen of Chaurus
 
-- Brew a potion of Spider pheromones and mate with a Spider
 - Wait a few days for the effects to start kicking in (play for a few days... don't use the wait button)
+
+At that point, you are meant to just go back on doing other quests and let things happen naturally.
+There will be two types of effects that will happen randomly, and more and more frequently.
+Once both types of effects have happened to you, you will receive a new quest objective.
+
+Don't just use the wait menu to spend time.. that will not work. 
+Events will happen as you are going about your business.
+
 - Talk to Danica about what happened
+- Brew a potion of Spider pheromones and mate with a Spider
+- Talk to Danica about what happened after mating with a spider
 - Seek advice from the Elder Roots about what to do next
 - Brew a potion of Chaurus pheromones and mate with a Chaurus
 - Report back to the Elder Roots about the effects of the Chaurus on the Seed
