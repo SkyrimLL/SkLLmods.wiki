@@ -10,7 +10,7 @@ Dwemer buildings were sucked into the Rift and parts of the distant world were s
 
 The Queen of that homeworld fought back the invasion. In her rage, and trying to protect her brood from these alien bipeds, she killed the one Dwemer that could have saved her - a scientist who went through the Rift on a mission to retrieve a key to the Tonal device used to open the doorway between worlds.
 
-Without the key, the Dwemers locked up the Rift as much as they could, but it was incomplete and the Queen found herself trapped between worlds.
+Without the key, the Dwemers locked up the Rift as much as they could, but it was incomplete and the Queen found herself trapped between worlds. They built a shrine, guarded by automatons, at the place of the doorway as a warning for others to stay away.
 
 For ages, she used a crack between dimensions to sends her brood through. Little by little, they brought spores, eggs, rocks and slowly turned the area into what Blackreach is today (Truth 1: Blackreach is an attempt by the Chaurus to terraform Tamriel into their homeworld).
 
