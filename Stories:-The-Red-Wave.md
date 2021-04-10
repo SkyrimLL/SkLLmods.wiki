@@ -19,6 +19,9 @@ And the idea for a Skyrim celebrity lookalike came from a recent episode of Game
 * You may leave the boat at any time but you can only go within the Solitude Docks area (up to the East Empire warehouse and up the stairs to the side of the road).
 * If you want to go further, you may buy a Day Pass from a staff member (100 gold)
 * You have to earn the boat 200 gold before you can buy a Day Pass
+* Day Passes expire at midnight.. keep that in mind if you buy one in the evening.
+* You may pay the staff with gold towards your debt. Any gold will help, even stolen or earned outside jobs.
+* You can save some gold in you bag in the lower deck and decide how much you want to give back toward your debt.
 * You may find the door to the boat locked. Talk to the Orc bouncer on the docks and he will unlock it for you.
 * You can entertain clients sexually or sell them drinks or skooma. Where you find drinks and skooma is up to you (several bottles are available on the boat to get you started... I tried with skooma but it comes up as stolen for some reason and cannot be sold).
 * The player has a value taking into account your condition: pregnant, infected with parasite, succubus or bimbo from hormones, and a few other parameters.
