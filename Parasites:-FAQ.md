@@ -2,7 +2,7 @@
 A: 
 Here is the structure of that Alternate assets archive.
 
-`Meshes\armor\KyneBlessing\gagChaurusQueen - Chaurus Jaw`
+`Data\Meshes\armor\KyneBlessing\gagChaurusQueen - Chaurus Jaw`
 
 Just copy the folders into your Skyrim folder so that they can all go into your Data/armor/KyneBlessing folder.
 
