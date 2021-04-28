@@ -10,7 +10,7 @@ Then go into that folder and only rename the folders you want to use (Remove eve
 
 For example here, if you want to use the alternate Chaurus Jaw headpiece, just remove ' - Chaurus Jaw' from the folder name:
 
-`Meshes\armor\KyneBlessing\gagChaurusQueen`
+`Data\Meshes\armor\KyneBlessing\gagChaurusQueen`
 
 You can use that method to turn on or off different alternate pieces just by changing the folder names.
 
