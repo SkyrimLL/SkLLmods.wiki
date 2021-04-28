@@ -1,4 +1,4 @@
-## Q: How to use the optional Chaurus QUeen asset files?
+## Q: How to use the optional Chaurus Queen asset files?
 A: 
 Here is the structure of that Alternate assets archive.
 
