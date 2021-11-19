@@ -63,3 +63,13 @@ A: I don't use EC spider or RND, so I can't comment on compatibility with thee m
 ## Q: Is there a bodyslide version for these meshes?  
 A: For that, I am afraid you will have to track down bodyslides for each of the Parasites, extract the meshes from the bsa archive and replace the files.
 I edited the meshes to look for textures in the folders of the mod. Depending on what you do, you may have to edit them again. 
+
+## Q: I have a problem where after giving birth I am stuck on the ground and can't move, any idea how to fix it
+
+A: That happens sometimes. There are a few ways to get out of it:
+
+* if you have Sanguine Debauchery installed, use the Submit key ('\' by default ) and click on the debug option. That should apply a ragdoll effect that will get you unstuck.
+* if you have SexLab aroused installed, press the N key until it triggers a masturbation animation. That will reset your pose.
+* if you are within reach of a chair or a work station, activating them can help too
+* basically, anything that can replace or reset your pose will help
+* if none of the above is available, you can always save and reload your game.
