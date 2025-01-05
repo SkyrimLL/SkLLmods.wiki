@@ -72,4 +72,21 @@ A: That happens sometimes. There are a few ways to get out of it:
 * if you have SexLab aroused installed, press the N key until it triggers a masturbation animation. That will reset your pose.
 * if you are within reach of a chair or a work station, activating them can help too
 * basically, anything that can replace or reset your pose will help
-* if none of the above is available, you can always save and reload your game.
+* if none of the above is available, you can always save and reload your game or try TCL to disable collision.
+
+## Q: I have a problem to find Sanctuary
+A: Sanctuary is near Danica bed, a trapdoor next to the bed on the ground in kynareth temple.
+
+## Q: Chaurus queen looks like a dragon, not a Chaurus Queen
+
+A: You probably have a mod to tweak Dragons. Make sure Parasites is loaded after that mod (or as close to the bottom of your list order).
+
+## Q: I have problem finding Tonal Device in Silent City
+
+A: Silend city is the city under the big sun in Blackreach, the device is Blue on a ledge, put the key, activate button after the popup came.
+
+## Q: I have a problem Queen Armor is not displayed on my character and/or spell don't work
+
+A: Go to MCM config>DeviousDevices>Device Underneath 1, go slot 32 body, disable, should work
+
+A: Spell do not work under TGM, also killing queen with 'kill' console, can occur a bug, kill her manually
